@@ -17,5 +17,5 @@ interface IncidenciesService {
     suspend fun getIncidenciaById(@Path("id") id: Int): Response<Incidencia>
 
     @POST("incidencies/{id}/comentaris")
-    suspend fun postComentari(@Path("id") id: Int, @Body request: ComentariRequest): Response<Unit>
+    suspend fun postComentari(@Path("id") id: Int, @Body request: ComentariRequest): Response<Comentari>
 }
